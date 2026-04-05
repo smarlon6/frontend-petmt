@@ -15,7 +15,7 @@ API oficial (Swagger):
 - **Vaga:** Desenvolvedor Front End  
 - **Tecnologia escolhida:** React (SPA)  
 - **Autor:** Marlon Sampaio Tunes  
-- **Repositório:** https://github.com/smarlon6/marlonsampaiotunes011283  
+- **Repositório:** https://github.com/smarlon6/frontend-petmt
 
 ---
 
@@ -218,8 +218,8 @@ O projeto foi **totalmente containerizado**, sem necessidade de Node.js local.
 ### Passos
 
 ```bash
-git clone https://github.com/smarlon6/marlonsampaiotunes011283
-cd marlonsampaiotunes011283
+git clone https://github.com/smarlon6/frontend-petmt
+cd frontend-petmt
 docker compose up -d --build
 
 Acesse:
